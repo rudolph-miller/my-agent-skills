@@ -13,6 +13,7 @@
 | `cleanup-worktrees` | 定期・単発のworktree削除を共通化し、活動除外・統合証拠・再照合・実行記録を確認する。 | `cleanup-worktrees/` |
 | `config-rollout-guard` | 対象環境の設定管理・実consumerと契約、互換性、反映順、起動確認を検証する。 | `config-rollout-guard/` |
 | `dev` | 元の要件・承認・指摘を保持し、実装・検証・PR作成と依頼されたworktree cleanupへ導く開発フロー。 | `dev/` |
+| `dev-review` | 目的・Notion仕様・自動レビューを踏まえ、最小変更と対応要否をフレッシュなコンテキストで検証する。 | `dev-review/` |
 | `gh-cli` | GitHub CLI（`gh`）の安全運用ガイド。破壊的操作は行わない。 | `gh-cli/` |
 | `memory-curator` | Codex Memoryを重複・snapshot・不変知識に分類して整理提案する。 | `memory-curator/` |
 | `publish-agent-skills` | committed SHAからskillをactiveとmirrorへ安全に配備・照合する。 | `publish-agent-skills/` |

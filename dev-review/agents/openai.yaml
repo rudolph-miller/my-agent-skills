@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Review"
+  short_description: "目的・最小変更・既存規約から、今回対応すべき指摘を見極めるレビュー"
+  default_prompt: "$dev-review でこのPRをフレッシュなコンテキストからレビューし、重要度と今回の対応要否を分けて報告して。"
